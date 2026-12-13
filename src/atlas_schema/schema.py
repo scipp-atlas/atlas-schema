@@ -262,7 +262,7 @@ class NtupleSchema(BaseSchema):  # type: ignore[misc]
     def _build_collections(
         self, field_names: list[str], input_contents: list[Any]
     ) -> tuple[KeysView[str], ValuesView[dict[str, Any]], list[str]]:
-        branch_forms = dict(zip(field_names, input_contents))
+        branch_forms = dict(zip(field_names, input_contents, strict=True))
 
         # parse into high-level records (collections, list collections, and singletons)
         collections = {
