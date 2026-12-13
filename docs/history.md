@@ -10,6 +10,8 @@ and this project adheres to
 
 **_Changed:_**
 
+- drop python 3.9 and 3.10
+
 **_Added:_**
 
 **_Fixed:_**
