@@ -1,14 +1,8 @@
 from __future__ import annotations
 
-import sys
-from enum import Enum, IntEnum
-
-if sys.version_info >= (3, 11):
-    from enum import EnumType
-else:
-    from enum import EnumMeta as EnumType
-
-from typing import Callable, TypeVar, cast
+from collections.abc import Callable
+from enum import Enum, EnumType, IntEnum
+from typing import TypeVar, cast
 
 _E = TypeVar("_E", bound=Enum)
 
